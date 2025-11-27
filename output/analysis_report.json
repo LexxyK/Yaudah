@@ -1,0 +1,45 @@
+{
+  "analysis_summary": {
+    "genetic_analysis": {},
+    "neural_analysis": {},
+    "ml_classification": {
+      "dataset": {
+        "n_samples": 500,
+        "n_features": 20,
+        "n_classes": 3,
+        "train_size": 350,
+        "test_size": 150
+      },
+      "models": {
+        "RandomForest": {
+          "train_accuracy": 1.0,
+          "test_accuracy": 0.7466666666666667
+        },
+        "BrainInspired": {
+          "train_accuracy": 1.0,
+          "test_accuracy": 0.7866666666666666
+        },
+        "SGD": {
+          "train_accuracy": 0.6542857142857142,
+          "test_accuracy": 0.6533333333333333
+        }
+      },
+      "best_model": "BrainInspired"
+    }
+  },
+  "files_generated": [
+    "dna_sequence.png",
+    "expression_heatmap.png",
+    "brain_gene_network.png",
+    "eeg_signals.png",
+    "frequency_spectrum.png",
+    "model.joblib"
+  ],
+  "recommendations": [
+    "Explore cross-validation for more robust model evaluation",
+    "Implement feature selection to identify most informative genes",
+    "Add statistical testing for differential expression analysis",
+    "Consider ensemble methods combining multiple model types",
+    "Implement real-time brain signal processing capabilities"
+  ]
+}
